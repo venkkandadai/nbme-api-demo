@@ -1,0 +1,30 @@
+{
+  "demo_version": "AAMC_DEMO_V1_2026-08-22",
+  "generated_at": "2026-08-22 11:42:58 EDT",
+  "data_status": "candidate_for_freeze",
+  "synthetic_data_notice": "All institutions, examinees, assessment records, scores, and outcomes in this demonstration are synthetic.",
+  "probability_of_passing_notice": "Probability of Passing values shown in this demonstration are synthetic and are provided solely to illustrate functionality. They do not represent operational NBME probability models, passing standards, or actual examinee outcomes.",
+  "demo_school_id": "979166",
+  "demo_school_name": "Generic Medical School A",
+  "counts": {
+    "assessment_products": 33,
+    "administrations": 500,
+    "assessed_students": 1414,
+    "full_exam_score_rows": 318918,
+    "total_score_rows": 34469,
+    "hero_candidates": 25,
+    "hero_candidate_score_rows": 8535,
+    "curriculum_summary_rows": 4339,
+    "probability_rows": 3776
+  },
+  "source_md5": {
+    "C:\\Users\\vkandadai\\Downloads\\SchoolDashboard_SynthData/schools.csv": "1c29a2de7acd94394bba6de0e2950328",
+    "C:\\Users\\vkandadai\\Downloads\\SchoolDashboard_SynthData/product_catalog.csv": "bd0672b8fe9481f85b2e3b69aaa80263",
+    "C:\\Users\\vkandadai\\Downloads\\SchoolDashboard_SynthData/report_runs.csv": "b8f47a058b444f7973c0d054da89504c",
+    "C:\\Users\\vkandadai\\Downloads\\SchoolDashboard_SynthData/examinees.csv": "781d72d47687b170db7eca92aeadbe2c",
+    "C:\\Users\\vkandadai\\Downloads\\SchoolDashboard_SynthData/scores_long.csv": "8b5af2212209170a83d398244a17458b",
+    "C:\\Users\\vkandadai\\Downloads\\SchoolDashboard_SynthData/MSDB_Track_A_Uploads/exam_uploads.csv": "ed2d625c0c19beefad4694466449642f",
+    "C:\\Users\\vkandadai\\Downloads\\SchoolDashboard_SynthData/MSDB_Track_A_Uploads/exam_score_uploads.csv": "2694783d3e4d27969b3abb0ea5678288",
+    "C:\\Users\\vkandadai\\Downloads\\SchoolDashboard_SynthData/MSDB_Track_A_Uploads/exam_examinee_prob_pass.csv": "0a90411e455e6bef4f2a185d5704176c"
+  }
+}

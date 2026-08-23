@@ -1,0 +1,892 @@
+examinee_id,examinee_name,order_id,test_date,program_name_short,series_name_short,exam_acronym,exam_modular_acronym,exam_name_long,cat_score_type,cat_score_val,tgt_exam_acronym,tgt_exam_prob_pass
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000016-1,2024-09-02,Self-Assessments,Clinical Science,CLNEUSA,NA,Clinical Neurology Self-Assessment,Scale,22,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000036-1,2024-09-30,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,36,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000084-1,2024-12-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,69,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000097-1,2024-12-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,76,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000102-1,2024-12-25,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,50,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000103-1,2024-12-26,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,72,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000114-1,2025-01-10,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,81,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000159-1,2025-03-30,Self-Assessments,Clinical Science,MEDICSA,NA,Medicine Self-Assessment,Scale,13,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000167-1,2025-04-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,59,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000176-1,2025-04-22,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,86,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000183-1,2025-04-25,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,75,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000191-1,2025-05-09,Subject Exams,Basic Science,GRSANAT,GAOnly,Gross Anatomy Subject Exam,EPC,100,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000231-1,2025-06-26,Self-Assessments,Clinical Science,EMERSA,NA,Emergency Medicine Self-Assessment,Scale,14,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000232-1,2025-06-27,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,93,STEP1,100
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000234-1,2025-06-30,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,44,STEP1,4
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000265-1,2025-08-07,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,40,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000267-1,2025-08-10,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,82,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000274-1,2025-08-20,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,66,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000291-1,2025-09-18,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,216,STEP2,44
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000292-1,2025-09-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,74,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000298-1,2025-10-02,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,65,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000329-1,2025-11-01,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,204,STEP2,27
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000332-1,2025-11-04,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,73,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000338-1,2025-11-13,Self-Assessments,Clinical Science,SURGSA,NA,Surgery Self-Assessment,Scale,19,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000362-1,2025-12-23,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,69,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000378-1,2026-01-26,Subject Exams,Basic Science,BIOCHEM,NA,Biochemistry Subject Exam,EPC,42,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000392-1,2026-02-28,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,74,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000397-1,2026-03-10,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,83,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000400-1,2026-03-14,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,60,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000417-1,2026-04-10,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,24,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000433-1,2026-05-10,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,71,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000443-1,2026-05-22,Self-Assessments,Clinical Science,MEDICSA,NA,Medicine Self-Assessment,Scale,20,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000448-1,2026-05-25,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,87,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000460-1,2026-06-13,Subject Exams,Clinical Science,MEDSUBI,NA,Internal Medicine Subject Exam,EPC,93,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000496-1,2026-08-13,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,55,NA,NA
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000499-1,2026-08-20,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,74,STEP1,94
+979166_E00164,TERRELL SHOEBOOT-OLIVER,OB-10000500-1,2026-08-22,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,92,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000019-1,2024-09-07,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,43,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000040-1,2024-10-03,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,56,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000044-1,2024-10-08,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,81,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000049-1,2024-10-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,61,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000054-1,2024-10-18,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,79,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000057-1,2024-10-19,Subject Exams,Basic Science,GRSANAT,GAOnly,Gross Anatomy Subject Exam,EPC,81,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000079-1,2024-11-24,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,68,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000088-1,2024-12-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,65,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000100-1,2024-12-22,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,95,STEP1,100
+979166_E00173,AMA SOMA NAGENDRA,OB-10000101-1,2024-12-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,64,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000121-1,2025-01-19,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,48,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000138-1,2025-02-10,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,70,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000144-1,2025-02-21,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,69,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000152-1,2025-03-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,65,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000206-1,2025-06-03,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,47,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000245-1,2025-07-18,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,48,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000256-1,2025-08-03,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,69,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000257-1,2025-08-03,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,80,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000271-1,2025-08-16,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,86,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000292-1,2025-09-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,85,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000307-1,2025-10-08,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,76,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000322-1,2025-10-22,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,81,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000323-1,2025-10-22,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,74,STEP1,94
+979166_E00173,AMA SOMA NAGENDRA,OB-10000339-1,2025-11-13,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,47,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000342-1,2025-11-14,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,214,STEP2,41
+979166_E00173,AMA SOMA NAGENDRA,OB-10000351-1,2025-12-02,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,58,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000355-1,2025-12-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,58,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000356-1,2025-12-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,69,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000397-1,2026-03-10,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,72,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000405-1,2026-03-21,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,78,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000414-1,2026-04-03,Subject Exams,Basic Science,PATH,NA,Pathology Subject Exam,EPC,49,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000421-1,2026-04-15,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,90,STEP1,100
+979166_E00173,AMA SOMA NAGENDRA,OB-10000436-1,2026-05-16,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,75,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000453-1,2026-05-31,Subject Exams,Clinical Science,MEDSUBI,NA,Internal Medicine Subject Exam,EPC,63,NA,NA
+979166_E00173,AMA SOMA NAGENDRA,OB-10000497-1,2026-08-16,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,52,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000008-1,2024-08-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,65,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000043-1,2024-10-05,Subject Exams,Basic Science,BEHAVE,NA,Behavioral Sciences Subject Exam,EPC,43,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000044-1,2024-10-08,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,82,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000045-1,2024-10-12,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,47,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000050-1,2024-10-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,86,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000057-1,2024-10-19,Subject Exams,Basic Science,GRSANAT,GAOnly,Gross Anatomy Subject Exam,EPC,92,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000058-1,2024-10-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,91,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000074-1,2024-11-18,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,80,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000087-1,2024-12-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,40,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000107-1,2025-01-01,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,55,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000119-1,2025-01-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,86,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000120-1,2025-01-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,65,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000170-1,2025-04-13,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,94,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000196-1,2025-05-22,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,66,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000229-1,2025-06-21,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,29,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000235-1,2025-07-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,73,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000244-1,2025-07-16,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,77,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000247-1,2025-07-20,Subject Exams,Basic Science,GRSANAT,GAOnly,Gross Anatomy Subject Exam,EPC,71,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000267-1,2025-08-10,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,100,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000270-1,2025-08-15,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,22,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000306-1,2025-10-07,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,59,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000310-1,2025-10-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,70,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000322-1,2025-10-22,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,72,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000329-1,2025-11-01,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,233,STEP2,69
+979166_E00185,JAMIE NORTON,OB-10000338-1,2025-11-13,Self-Assessments,Clinical Science,SURGSA,NA,Surgery Self-Assessment,Scale,14,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000341-1,2025-11-13,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,69,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000353-1,2025-12-05,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,43,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000354-1,2025-12-08,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,64,STEP1,69
+979166_E00185,JAMIE NORTON,OB-10000367-1,2025-12-30,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,77,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000373-1,2026-01-12,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,193,STEP2,16
+979166_E00185,JAMIE NORTON,OB-10000412-1,2026-03-29,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,58,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000418-1,2026-04-11,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,72,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000431-1,2026-05-04,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,56,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000443-1,2026-05-22,Self-Assessments,Clinical Science,MEDICSA,NA,Medicine Self-Assessment,Scale,26,NA,NA
+979166_E00185,JAMIE NORTON,OB-10000474-1,2026-07-04,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,87,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000009-1,2024-08-20,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,64,STEP1,69
+979166_E00223,JOSHUA GROESBECK,OB-10000077-1,2024-11-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,46,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000096-1,2024-12-19,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,79,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000101-1,2024-12-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,66,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000124-1,2025-01-21,Self-Assessments,Clinical Science,FAMEDSA,NA,Family Medicine Self-Assessment,Scale,20,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000130-1,2025-01-30,Subject Exams,Basic Science,BIOCHEM,NA,Biochemistry Subject Exam,EPC,75,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000149-1,2025-03-08,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,93,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000150-1,2025-03-14,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,77,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000151-1,2025-03-18,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,74,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000189-1,2025-05-08,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,57,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000211-1,2025-06-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,75,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000223-1,2025-06-19,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,56,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000290-1,2025-09-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,57,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000294-1,2025-09-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,64,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000296-1,2025-09-26,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,75,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000303-1,2025-10-04,Subject Exams,Advanced Clinical Science,EMERMED,NA,Emergency Medicine Subject Exam,EPC,56,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000322-1,2025-10-22,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,62,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000336-1,2025-11-11,Subject Exams,Basic Science,PHYSIO,PhyOnly,Physiology Subject Exam,EPC,52,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000341-1,2025-11-13,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,66,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000343-1,2025-11-16,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,95,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000344-1,2025-11-18,Self-Assessments,Comprehensive,CCSSA,NA,Comprehensive Clinical Science Self-Assessment,Scale,204,STEP2,27
+979166_E00223,JOSHUA GROESBECK,OB-10000361-1,2025-12-21,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,75,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000371-1,2026-01-09,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,208,STEP2,32
+979166_E00223,JOSHUA GROESBECK,OB-10000375-1,2026-01-17,Self-Assessments,Clinical Science,PEDSSA,NA,Pediatrics Self-Assessment,Scale,18,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000377-1,2026-01-24,Subject Exams,Basic Science,BIOCHEM,NA,Biochemistry Subject Exam,EPC,65,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000381-1,2026-02-02,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,63,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000388-1,2026-02-24,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,53,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000395-1,2026-03-06,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,75,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000398-1,2026-03-11,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,49,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000429-1,2026-04-25,Self-Assessments,Clinical Science,EMERSA,NA,Emergency Medicine Self-Assessment,Scale,23,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000433-1,2026-05-10,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,68,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000452-1,2026-05-31,Subject Exams,Clinical Science,MEDSUBI,NA,Internal Medicine Subject Exam,EPC,39,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000471-1,2026-06-28,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,25,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000475-1,2026-07-04,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,74,NA,NA
+979166_E00223,JOSHUA GROESBECK,OB-10000493-1,2026-08-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,67,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000030-1,2024-09-24,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,52,STEP1,17
+979166_E00323,BENJAMIN TINDLE,OB-10000038-1,2024-10-03,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,64,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000057-1,2024-10-19,Subject Exams,Basic Science,GRSANAT,GAOnly,Gross Anatomy Subject Exam,EPC,69,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000059-1,2024-10-22,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,45,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000061-1,2024-10-24,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,85,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000068-1,2024-11-08,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,91,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000076-1,2024-11-22,Subject Exams,Basic Science,BEHAVE,NA,Behavioral Sciences Subject Exam,EPC,54,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000092-1,2024-12-15,Self-Assessments,Clinical Science,PEDSSA,NA,Pediatrics Self-Assessment,Scale,21,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000106-1,2025-01-01,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,41,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000114-1,2025-01-10,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,80,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000122-1,2025-01-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,70,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000129-1,2025-01-28,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,40,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000135-1,2025-02-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,62,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000165-1,2025-04-06,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,63,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000170-1,2025-04-13,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,39,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000195-1,2025-05-22,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,80,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000232-1,2025-06-27,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,61,STEP1,55
+979166_E00323,BENJAMIN TINDLE,OB-10000242-1,2025-07-09,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,89,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000265-1,2025-08-07,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,57,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000267-1,2025-08-10,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,66,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000307-1,2025-10-08,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,62,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000324-1,2025-10-24,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,233,STEP2,69
+979166_E00323,BENJAMIN TINDLE,OB-10000327-1,2025-11-01,Self-Assessments,Clinical Science,FAMEDSA,NA,Family Medicine Self-Assessment,Scale,22,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000331-1,2025-11-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,90,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000335-1,2025-11-10,Subject Exams,Clinical Science,MEDSUBI,NA,Internal Medicine Subject Exam,EPC,75,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000341-1,2025-11-13,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,68,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000359-1,2025-12-15,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,69,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000367-1,2025-12-30,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,61,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000404-1,2026-03-20,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,227,STEP2,61
+979166_E00323,BENJAMIN TINDLE,OB-10000414-1,2026-04-03,Subject Exams,Basic Science,PATH,NA,Pathology Subject Exam,EPC,77,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000449-1,2026-05-26,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,77,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000480-1,2026-07-14,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,69,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000484-1,2026-07-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,71,NA,NA
+979166_E00323,BENJAMIN TINDLE,OB-10000494-1,2026-08-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,51,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000022-1,2024-09-08,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,82,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000028-1,2024-09-21,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,72,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000033-1,2024-09-28,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,95,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000057-1,2024-10-19,Subject Exams,Basic Science,GRSANAT,GAOnly,Gross Anatomy Subject Exam,EPC,85,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000058-1,2024-10-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,90,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000087-1,2024-12-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,60,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000097-1,2024-12-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,69,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000119-1,2025-01-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,66,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000120-1,2025-01-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,36,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000168-1,2025-04-11,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,38,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000175-1,2025-04-22,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,68,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000176-1,2025-04-22,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,70,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000249-1,2025-07-23,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,61,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000290-1,2025-09-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,65,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000304-1,2025-10-06,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,61,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000306-1,2025-10-07,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,70,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000312-1,2025-10-13,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,70,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000322-1,2025-10-22,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,34,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000324-1,2025-10-24,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,192,STEP2,15
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000352-1,2025-12-02,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,96,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000361-1,2025-12-21,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,85,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000366-1,2025-12-30,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,70,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000374-1,2026-01-16,Self-Assessments,Clinical Science,MEDICSA,NA,Medicine Self-Assessment,Scale,16,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000393-1,2026-03-03,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,57,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000399-1,2026-03-12,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,80,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000403-1,2026-03-18,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,75,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000408-1,2026-03-22,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,63,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000420-1,2026-04-13,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,48,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000448-1,2026-05-25,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,69,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000452-1,2026-05-31,Subject Exams,Clinical Science,MEDSUBI,NA,Internal Medicine Subject Exam,EPC,80,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000457-1,2026-06-08,Self-Assessments,Clinical Science,SURGSA,NA,Surgery Self-Assessment,Scale,25,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000461-1,2026-06-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,56,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000464-1,2026-06-18,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,91,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000475-1,2026-07-04,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,47,NA,NA
+979166_E00383,LEANDRA EL-YOUSIF,OB-10000482-1,2026-07-18,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,59,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000013-1,2024-08-25,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,90,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000030-1,2024-09-24,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,34,STEP1,1
+979166_E00386,FELICIA FAHN,OB-10000042-1,2024-10-05,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,41,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000058-1,2024-10-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,97,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000077-1,2024-11-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,64,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000078-1,2024-11-24,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,67,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000089-1,2024-12-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,58,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000094-1,2024-12-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,46,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000112-1,2025-01-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,53,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000147-1,2025-03-03,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,77,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000150-1,2025-03-14,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,72,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000164-1,2025-04-06,Self-Assessments,Comprehensive,CCMSA,NA,Comprehensive Clinical Medicine Self-Assessment,Scale,658,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000165-1,2025-04-06,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,40,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000190-1,2025-05-09,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,63,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000193-1,2025-05-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,69,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000202-1,2025-05-31,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,73,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000227-1,2025-06-20,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,65,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000238-1,2025-07-07,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,63,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000265-1,2025-08-07,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,64,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000266-1,2025-08-08,Subject Exams,Basic Science,PATH,NA,Pathology Subject Exam,EPC,40,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000273-1,2025-08-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,45,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000280-1,2025-08-28,Self-Assessments,Comprehensive,CBSSA,NA,Comprehensive Basic Science Self-Assessment,EPC,54,STEP1,23
+979166_E00386,FELICIA FAHN,OB-10000308-1,2025-10-08,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,75,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000324-1,2025-10-24,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,208,STEP2,32
+979166_E00386,FELICIA FAHN,OB-10000349-1,2025-11-30,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,47,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000371-1,2026-01-09,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,248,STEP2,85
+979166_E00386,FELICIA FAHN,OB-10000388-1,2026-02-24,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,59,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000398-1,2026-03-11,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,89,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000405-1,2026-03-21,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,83,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000416-1,2026-04-08,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,88,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000425-1,2026-04-22,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,83,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000435-1,2026-05-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,88,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000447-1,2026-05-25,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,47,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000453-1,2026-05-31,Subject Exams,Clinical Science,MEDSUBI,NA,Internal Medicine Subject Exam,EPC,59,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000457-1,2026-06-08,Self-Assessments,Clinical Science,SURGSA,NA,Surgery Self-Assessment,Scale,18,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000461-1,2026-06-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,62,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000464-1,2026-06-18,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,29,NA,NA
+979166_E00386,FELICIA FAHN,OB-10000493-1,2026-08-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,74,NA,NA
+979166_E00393,TY CESPEDES,OB-10000005-1,2024-08-11,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,62,NA,NA
+979166_E00393,TY CESPEDES,OB-10000029-1,2024-09-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,44,NA,NA
+979166_E00393,TY CESPEDES,OB-10000037-1,2024-09-30,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,77,NA,NA
+979166_E00393,TY CESPEDES,OB-10000042-1,2024-10-05,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,92,NA,NA
+979166_E00393,TY CESPEDES,OB-10000062-1,2024-10-24,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,83,NA,NA
+979166_E00393,TY CESPEDES,OB-10000084-1,2024-12-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,66,NA,NA
+979166_E00393,TY CESPEDES,OB-10000089-1,2024-12-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,46,NA,NA
+979166_E00393,TY CESPEDES,OB-10000097-1,2024-12-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,67,NA,NA
+979166_E00393,TY CESPEDES,OB-10000100-1,2024-12-22,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,58,STEP1,40
+979166_E00393,TY CESPEDES,OB-10000152-1,2025-03-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,83,NA,NA
+979166_E00393,TY CESPEDES,OB-10000156-1,2025-03-24,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,222,STEP2,53
+979166_E00393,TY CESPEDES,OB-10000163-1,2025-04-04,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,31,NA,NA
+979166_E00393,TY CESPEDES,OB-10000167-1,2025-04-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,58,NA,NA
+979166_E00393,TY CESPEDES,OB-10000195-1,2025-05-22,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,43,NA,NA
+979166_E00393,TY CESPEDES,OB-10000212-1,2025-06-09,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,77,NA,NA
+979166_E00393,TY CESPEDES,OB-10000213-1,2025-06-09,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,98,NA,NA
+979166_E00393,TY CESPEDES,OB-10000226-1,2025-06-20,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,58,NA,NA
+979166_E00393,TY CESPEDES,OB-10000227-1,2025-06-20,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,61,NA,NA
+979166_E00393,TY CESPEDES,OB-10000234-1,2025-06-30,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,79,STEP1,98
+979166_E00393,TY CESPEDES,OB-10000249-1,2025-07-23,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,80,NA,NA
+979166_E00393,TY CESPEDES,OB-10000283-1,2025-09-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,64,NA,NA
+979166_E00393,TY CESPEDES,OB-10000295-1,2025-09-24,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,53,NA,NA
+979166_E00393,TY CESPEDES,OB-10000307-1,2025-10-08,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,45,NA,NA
+979166_E00393,TY CESPEDES,OB-10000310-1,2025-10-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,69,NA,NA
+979166_E00393,TY CESPEDES,OB-10000311-1,2025-10-12,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,72,NA,NA
+979166_E00393,TY CESPEDES,OB-10000342-1,2025-11-14,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,217,STEP2,45
+979166_E00393,TY CESPEDES,OB-10000373-1,2026-01-12,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,196,STEP2,18
+979166_E00393,TY CESPEDES,OB-10000380-1,2026-01-27,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,100,NA,NA
+979166_E00393,TY CESPEDES,OB-10000388-1,2026-02-24,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,89,NA,NA
+979166_E00393,TY CESPEDES,OB-10000425-1,2026-04-22,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,68,NA,NA
+979166_E00393,TY CESPEDES,OB-10000441-1,2026-05-22,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,58,NA,NA
+979166_E00393,TY CESPEDES,OB-10000467-1,2026-06-22,Subject Exams,Advanced Clinical Science,EMERMED,NA,Emergency Medicine Subject Exam,EPC,77,NA,NA
+979166_E00393,TY CESPEDES,OB-10000470-1,2026-06-27,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,86,STEP1,99
+979166_E00393,TY CESPEDES,OB-10000484-1,2026-07-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,87,NA,NA
+979166_E00393,TY CESPEDES,OB-10000494-1,2026-08-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,49,NA,NA
+979166_E00393,TY CESPEDES,OB-10000500-1,2026-08-22,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,62,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000009-1,2024-08-20,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,63,STEP1,65
+979166_E00414,ELBERTA BONILLA,OB-10000012-1,2024-08-24,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,63,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000041-1,2024-10-05,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,29,STEP1,0
+979166_E00414,ELBERTA BONILLA,OB-10000050-1,2024-10-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,82,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000064-1,2024-10-29,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,217,STEP2,45
+979166_E00414,ELBERTA BONILLA,OB-10000085-1,2024-12-07,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,61,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000086-1,2024-12-07,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,55,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000089-1,2024-12-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,68,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000119-1,2025-01-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,75,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000120-1,2025-01-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,49,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000129-1,2025-01-28,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,49,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000136-1,2025-02-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,61,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000151-1,2025-03-18,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,59,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000152-1,2025-03-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,52,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000163-1,2025-04-04,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,43,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000204-1,2025-05-31,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,62,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000212-1,2025-06-09,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,63,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000243-1,2025-07-10,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,66,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000250-1,2025-07-27,Self-Assessments,Comprehensive,CBSSA,NA,Comprehensive Basic Science Self-Assessment,EPC,79,STEP1,98
+979166_E00414,ELBERTA BONILLA,OB-10000302-1,2025-10-04,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,259,STEP2,92
+979166_E00414,ELBERTA BONILLA,OB-10000323-1,2025-10-22,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,56,STEP1,31
+979166_E00414,ELBERTA BONILLA,OB-10000327-1,2025-11-01,Self-Assessments,Clinical Science,FAMEDSA,NA,Family Medicine Self-Assessment,Scale,16,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000332-1,2025-11-04,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,94,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000333-1,2025-11-05,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,56,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000341-1,2025-11-13,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,82,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000344-1,2025-11-18,Self-Assessments,Comprehensive,CCSSA,NA,Comprehensive Clinical Science Self-Assessment,Scale,229,STEP2,64
+979166_E00414,ELBERTA BONILLA,OB-10000374-1,2026-01-16,Self-Assessments,Clinical Science,MEDICSA,NA,Medicine Self-Assessment,Scale,22,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000375-1,2026-01-17,Self-Assessments,Clinical Science,PEDSSA,NA,Pediatrics Self-Assessment,Scale,23,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000398-1,2026-03-11,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,56,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000410-1,2026-03-23,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,71,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000436-1,2026-05-16,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,50,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000456-1,2026-06-07,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,90,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000457-1,2026-06-08,Self-Assessments,Clinical Science,SURGSA,NA,Surgery Self-Assessment,Scale,25,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000458-1,2026-06-09,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,64,NA,NA
+979166_E00414,ELBERTA BONILLA,OB-10000459-1,2026-06-12,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,58,STEP1,40
+979166_E00414,ELBERTA BONILLA,OB-10000494-1,2026-08-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,65,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000002-1,2024-08-01,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,201,STEP2,23
+979166_E00427,MAWHIBA LYNCH,OB-10000009-1,2024-08-20,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,56,STEP1,31
+979166_E00427,MAWHIBA LYNCH,OB-10000038-1,2024-10-03,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,50,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000042-1,2024-10-05,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,68,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000048-1,2024-10-14,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,53,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000073-1,2024-11-18,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,88,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000077-1,2024-11-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,43,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000089-1,2024-12-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,35,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000139-1,2025-02-12,Self-Assessments,Clinical Science,OBGYNSA,NA,Obstetrics & Gynecology Self-Assessment,Scale,25,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000150-1,2025-03-14,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,79,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000153-1,2025-03-19,Self-Assessments,Clinical Science,PEDSSA,NA,Pediatrics Self-Assessment,Scale,16,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000173-1,2025-04-21,Self-Assessments,Clinical Science,PEDSSA,NA,Pediatrics Self-Assessment,Scale,17,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000188-1,2025-05-05,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,75,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000224-1,2025-06-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,47,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000230-1,2025-06-25,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,69,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000237-1,2025-07-05,Subject Exams,Basic Science,BIOCHEM,NA,Biochemistry Subject Exam,EPC,40,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000240-1,2025-07-07,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,85,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000242-1,2025-07-09,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,73,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000267-1,2025-08-10,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,100,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000280-1,2025-08-28,Self-Assessments,Comprehensive,CBSSA,NA,Comprehensive Basic Science Self-Assessment,EPC,73,STEP1,93
+979166_E00427,MAWHIBA LYNCH,OB-10000283-1,2025-09-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,64,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000285-1,2025-09-04,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,67,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000291-1,2025-09-18,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,238,STEP2,75
+979166_E00427,MAWHIBA LYNCH,OB-10000295-1,2025-09-24,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,48,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000324-1,2025-10-24,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,196,STEP2,18
+979166_E00427,MAWHIBA LYNCH,OB-10000360-1,2025-12-21,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,87,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000373-1,2026-01-12,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,242,STEP2,80
+979166_E00427,MAWHIBA LYNCH,OB-10000377-1,2026-01-24,Subject Exams,Basic Science,BIOCHEM,NA,Biochemistry Subject Exam,EPC,51,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000384-1,2026-02-13,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,86,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000396-1,2026-03-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,66,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000403-1,2026-03-18,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,69,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000411-1,2026-03-28,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,197,STEP2,19
+979166_E00427,MAWHIBA LYNCH,OB-10000449-1,2026-05-26,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,57,NA,NA
+979166_E00427,MAWHIBA LYNCH,OB-10000463-1,2026-06-18,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,48,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000038-1,2024-10-03,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,88,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000072-1,2024-11-11,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,51,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000087-1,2024-12-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,69,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000097-1,2024-12-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,68,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000103-1,2024-12-26,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,52,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000109-1,2025-01-02,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,66,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000136-1,2025-02-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,64,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000147-1,2025-03-03,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,95,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000176-1,2025-04-22,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,60,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000188-1,2025-05-05,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,47,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000187-1,2025-05-05,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,96,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000204-1,2025-05-31,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,64,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000207-1,2025-06-04,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,50,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000214-1,2025-06-12,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,80,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000216-1,2025-06-14,Self-Assessments,Clinical Science,SURGSA,NA,Surgery Self-Assessment,Scale,21,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000225-1,2025-06-20,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,81,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000236-1,2025-07-04,Subject Exams,Basic Science,PATH,NA,Pathology Subject Exam,EPC,67,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000250-1,2025-07-27,Self-Assessments,Comprehensive,CBSSA,NA,Comprehensive Basic Science Self-Assessment,EPC,85,STEP1,99
+979166_E00453,TAMMY SOLORZANO,OB-10000255-1,2025-08-01,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,65,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000292-1,2025-09-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,63,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000297-1,2025-09-28,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,59,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000302-1,2025-10-04,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,280,STEP2,98
+979166_E00453,TAMMY SOLORZANO,OB-10000313-1,2025-10-13,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,76,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000331-1,2025-11-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,61,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000363-1,2025-12-25,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,70,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000371-1,2026-01-09,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,235,STEP2,72
+979166_E00453,TAMMY SOLORZANO,OB-10000392-1,2026-02-28,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,78,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000407-1,2026-03-21,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,25,STEP1,0
+979166_E00453,TAMMY SOLORZANO,OB-10000422-1,2026-04-18,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,69,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000435-1,2026-05-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,78,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000446-1,2026-05-23,Subject Exams,Clinical Science,MEDSUBI,NA,Internal Medicine Subject Exam,EPC,65,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000449-1,2026-05-26,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,83,NA,NA
+979166_E00453,TAMMY SOLORZANO,OB-10000470-1,2026-06-27,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,46,STEP1,6
+979166_E00453,TAMMY SOLORZANO,OB-10000483-1,2026-07-18,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,85,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000028-1,2024-09-21,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,63,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000052-1,2024-10-17,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,56,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000057-1,2024-10-19,Subject Exams,Basic Science,GRSANAT,GAOnly,Gross Anatomy Subject Exam,EPC,83,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000061-1,2024-10-24,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,62,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000083-1,2024-12-02,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,83,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000131-1,2025-02-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,57,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000134-1,2025-02-07,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,79,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000153-1,2025-03-19,Self-Assessments,Clinical Science,PEDSSA,NA,Pediatrics Self-Assessment,Scale,26,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000170-1,2025-04-13,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,62,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000182-1,2025-04-24,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,78,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000193-1,2025-05-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,66,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000196-1,2025-05-22,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,59,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000218-1,2025-06-15,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,79,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000222-1,2025-06-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,57,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000236-1,2025-07-04,Subject Exams,Basic Science,PATH,NA,Pathology Subject Exam,EPC,65,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000246-1,2025-07-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,74,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000267-1,2025-08-10,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,51,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000268-1,2025-08-13,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,81,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000274-1,2025-08-20,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,40,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000280-1,2025-08-28,Self-Assessments,Comprehensive,CBSSA,NA,Comprehensive Basic Science Self-Assessment,EPC,72,STEP1,92
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000290-1,2025-09-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,71,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000296-1,2025-09-26,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,40,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000304-1,2025-10-06,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,56,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000330-1,2025-11-03,Self-Assessments,Clinical Science,SURGSA,NA,Surgery Self-Assessment,Scale,24,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000331-1,2025-11-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,54,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000333-1,2025-11-05,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,70,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000336-1,2025-11-11,Subject Exams,Basic Science,PHYSIO,PhyOnly,Physiology Subject Exam,EPC,86,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000342-1,2025-11-14,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,232,STEP2,68
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000344-1,2025-11-18,Self-Assessments,Comprehensive,CCSSA,NA,Comprehensive Clinical Science Self-Assessment,Scale,250,STEP2,87
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000360-1,2025-12-21,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,44,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000404-1,2026-03-20,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,262,STEP2,93
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000411-1,2026-03-28,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,190,STEP2,13
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000417-1,2026-04-10,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,73,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000419-1,2026-04-11,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,66,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000448-1,2026-05-25,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,70,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000475-1,2026-07-04,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,58,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000491-1,2026-08-07,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,86,NA,NA
+979166_E00523,NICOLE VIGIL-ROACH,OB-10000497-1,2026-08-16,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,93,NA,NA
+979166_E00601,SELENE BROWN,OB-10000003-1,2024-08-02,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,65,NA,NA
+979166_E00601,SELENE BROWN,OB-10000005-1,2024-08-11,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,71,NA,NA
+979166_E00601,SELENE BROWN,OB-10000011-1,2024-08-22,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,50,NA,NA
+979166_E00601,SELENE BROWN,OB-10000020-1,2024-09-07,Self-Assessments,Comprehensive,CBSSA,NA,Comprehensive Basic Science Self-Assessment,EPC,100,STEP1,100
+979166_E00601,SELENE BROWN,OB-10000038-1,2024-10-03,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,92,NA,NA
+979166_E00601,SELENE BROWN,OB-10000045-1,2024-10-12,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,81,NA,NA
+979166_E00601,SELENE BROWN,OB-10000054-1,2024-10-18,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,60,NA,NA
+979166_E00601,SELENE BROWN,OB-10000062-1,2024-10-24,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,71,NA,NA
+979166_E00601,SELENE BROWN,OB-10000077-1,2024-11-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,97,NA,NA
+979166_E00601,SELENE BROWN,OB-10000095-1,2024-12-17,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,67,NA,NA
+979166_E00601,SELENE BROWN,OB-10000099-1,2024-12-21,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,218,STEP2,47
+979166_E00601,SELENE BROWN,OB-10000103-1,2024-12-26,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,61,NA,NA
+979166_E00601,SELENE BROWN,OB-10000114-1,2025-01-10,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,75,NA,NA
+979166_E00601,SELENE BROWN,OB-10000193-1,2025-05-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,72,NA,NA
+979166_E00601,SELENE BROWN,OB-10000202-1,2025-05-31,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,54,NA,NA
+979166_E00601,SELENE BROWN,OB-10000225-1,2025-06-20,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,38,NA,NA
+979166_E00601,SELENE BROWN,OB-10000247-1,2025-07-20,Subject Exams,Basic Science,GRSANAT,GAOnly,Gross Anatomy Subject Exam,EPC,46,NA,NA
+979166_E00601,SELENE BROWN,OB-10000256-1,2025-08-03,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,60,NA,NA
+979166_E00601,SELENE BROWN,OB-10000277-1,2025-08-23,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,56,NA,NA
+979166_E00601,SELENE BROWN,OB-10000281-1,2025-08-31,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,67,NA,NA
+979166_E00601,SELENE BROWN,OB-10000296-1,2025-09-26,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,51,NA,NA
+979166_E00601,SELENE BROWN,OB-10000326-1,2025-10-27,Self-Assessments,Clinical Science,FAMEDSA,NA,Family Medicine Self-Assessment,Scale,16,NA,NA
+979166_E00601,SELENE BROWN,OB-10000334-1,2025-11-09,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,65,NA,NA
+979166_E00601,SELENE BROWN,OB-10000338-1,2025-11-13,Self-Assessments,Clinical Science,SURGSA,NA,Surgery Self-Assessment,Scale,19,NA,NA
+979166_E00601,SELENE BROWN,OB-10000342-1,2025-11-14,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,182,STEP2,9
+979166_E00601,SELENE BROWN,OB-10000344-1,2025-11-18,Self-Assessments,Comprehensive,CCSSA,NA,Comprehensive Clinical Science Self-Assessment,Scale,292,STEP2,99
+979166_E00601,SELENE BROWN,OB-10000353-1,2025-12-05,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,51,NA,NA
+979166_E00601,SELENE BROWN,OB-10000354-1,2025-12-08,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,59,STEP1,45
+979166_E00601,SELENE BROWN,OB-10000413-1,2026-03-30,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,78,NA,NA
+979166_E00601,SELENE BROWN,OB-10000435-1,2026-05-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,74,NA,NA
+979166_E00601,SELENE BROWN,OB-10000449-1,2026-05-26,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,74,NA,NA
+979166_E00601,SELENE BROWN,OB-10000472-1,2026-06-30,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,54,NA,NA
+979166_E00601,SELENE BROWN,OB-10000484-1,2026-07-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,71,NA,NA
+979166_E00601,SELENE BROWN,OB-10000498-1,2026-08-17,Subject Exams,Basic Science,PATH,NA,Pathology Subject Exam,EPC,54,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000024-1,2024-09-10,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,82,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000031-1,2024-09-25,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,248,STEP2,85
+979166_E00644,CHAMERA EL-ANSARI,OB-10000037-1,2024-09-30,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,99,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000041-1,2024-10-05,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,99,STEP1,100
+979166_E00644,CHAMERA EL-ANSARI,OB-10000048-1,2024-10-14,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,70,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000047-1,2024-10-14,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,60,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000055-1,2024-10-18,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,70,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000078-1,2024-11-24,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,70,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000082-1,2024-12-02,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,65,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000094-1,2024-12-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,74,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000115-1,2025-01-12,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,63,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000134-1,2025-02-07,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,89,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000136-1,2025-02-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,98,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000146-1,2025-02-28,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,76,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000165-1,2025-04-06,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,81,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000181-1,2025-04-24,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,92,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000236-1,2025-07-04,Subject Exams,Basic Science,PATH,NA,Pathology Subject Exam,EPC,65,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000239-1,2025-07-07,Self-Assessments,Comprehensive,CBSSA,NA,Comprehensive Basic Science Self-Assessment,EPC,64,STEP1,69
+979166_E00644,CHAMERA EL-ANSARI,OB-10000244-1,2025-07-16,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,68,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000273-1,2025-08-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,43,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000279-1,2025-08-28,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,50,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000285-1,2025-09-04,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,74,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000313-1,2025-10-13,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,88,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000314-1,2025-10-14,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,64,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000322-1,2025-10-22,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,59,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000328-1,2025-11-01,Subject Exams,Basic Science,PHYSIO,PhyOnly,Physiology Subject Exam,EPC,100,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000331-1,2025-11-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,76,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000343-1,2025-11-16,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,86,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000354-1,2025-12-08,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,56,STEP1,31
+979166_E00644,CHAMERA EL-ANSARI,OB-10000355-1,2025-12-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,80,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000388-1,2026-02-24,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,93,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000400-1,2026-03-14,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,61,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000422-1,2026-04-18,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,73,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000466-1,2026-06-22,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,68,NA,NA
+979166_E00644,CHAMERA EL-ANSARI,OB-10000484-1,2026-07-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,71,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000014-1,2024-08-30,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,59,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000074-1,2024-11-18,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,52,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000082-1,2024-12-02,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,61,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000086-1,2024-12-07,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,64,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000093-1,2024-12-16,Subject Exams,Clinical Science,MEDSUBI,NA,Internal Medicine Subject Exam,EPC,63,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000100-1,2024-12-22,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,91,STEP1,100
+979166_E00673,MATHEW OSAZUWA,OB-10000101-1,2024-12-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,42,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000102-1,2024-12-25,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,61,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000107-1,2025-01-01,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,100,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000109-1,2025-01-02,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,45,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000115-1,2025-01-12,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,29,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000150-1,2025-03-14,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,56,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000161-1,2025-04-01,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,62,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000174-1,2025-04-21,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,82,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000191-1,2025-05-09,Subject Exams,Basic Science,GRSANAT,GAOnly,Gross Anatomy Subject Exam,EPC,46,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000207-1,2025-06-04,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,44,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000264-1,2025-08-07,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,30,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000271-1,2025-08-16,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,79,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000285-1,2025-09-04,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,83,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000295-1,2025-09-24,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,83,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000297-1,2025-09-28,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,16,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000302-1,2025-10-04,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,214,STEP2,41
+979166_E00673,MATHEW OSAZUWA,OB-10000324-1,2025-10-24,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,223,STEP2,55
+979166_E00673,MATHEW OSAZUWA,OB-10000349-1,2025-11-30,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,87,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000353-1,2025-12-05,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,85,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000358-1,2025-12-13,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,66,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000384-1,2026-02-13,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,55,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000385-1,2026-02-14,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,87,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000390-1,2026-02-26,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,24,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000400-1,2026-03-14,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,69,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000410-1,2026-03-23,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,56,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000412-1,2026-03-29,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,40,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000438-1,2026-05-18,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,82,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000454-1,2026-06-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,59,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000480-1,2026-07-14,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,75,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000496-1,2026-08-13,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,85,NA,NA
+979166_E00673,MATHEW OSAZUWA,OB-10000497-1,2026-08-16,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,77,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000007-1,2024-08-15,Self-Assessments,Clinical Science,MEDICSA,NA,Medicine Self-Assessment,Scale,18,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000016-1,2024-09-02,Self-Assessments,Clinical Science,CLNEUSA,NA,Clinical Neurology Self-Assessment,Scale,18,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000029-1,2024-09-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,52,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000030-1,2024-09-24,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,46,STEP1,6
+979166_E00714,ETHAN PHILLIPS,OB-10000052-1,2024-10-17,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,56,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000054-1,2024-10-18,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,62,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000065-1,2024-10-30,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,69,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000075-1,2024-11-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,44,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000087-1,2024-12-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,49,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000088-1,2024-12-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,92,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000118-1,2025-01-14,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,75,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000119-1,2025-01-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,59,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000133-1,2025-02-05,Self-Assessments,Clinical Science,SURGSA,NA,Surgery Self-Assessment,Scale,26,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000196-1,2025-05-22,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,73,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000211-1,2025-06-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,92,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000242-1,2025-07-09,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,52,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000256-1,2025-08-03,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,51,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000258-1,2025-08-04,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,68,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000259-1,2025-08-04,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,92,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000269-1,2025-08-14,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,48,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000298-1,2025-10-02,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,60,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000302-1,2025-10-04,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,210,STEP2,35
+979166_E00714,ETHAN PHILLIPS,OB-10000305-1,2025-10-06,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,47,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000316-1,2025-10-14,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,201,STEP2,23
+979166_E00714,ETHAN PHILLIPS,OB-10000326-1,2025-10-27,Self-Assessments,Clinical Science,FAMEDSA,NA,Family Medicine Self-Assessment,Scale,22,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000333-1,2025-11-05,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,74,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000334-1,2025-11-09,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,53,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000356-1,2025-12-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,57,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000358-1,2025-12-13,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,57,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000391-1,2026-02-26,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,58,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000404-1,2026-03-20,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,190,STEP2,13
+979166_E00714,ETHAN PHILLIPS,OB-10000405-1,2026-03-21,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,59,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000465-1,2026-06-18,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,52,NA,NA
+979166_E00714,ETHAN PHILLIPS,OB-10000468-1,2026-06-25,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,230,STEP2,65
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000014-1,2024-08-30,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,77,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000020-1,2024-09-07,Self-Assessments,Comprehensive,CBSSA,NA,Comprehensive Basic Science Self-Assessment,EPC,77,STEP1,97
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000042-1,2024-10-05,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,73,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000050-1,2024-10-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,77,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000051-1,2024-10-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,69,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000094-1,2024-12-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,61,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000113-1,2025-01-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,51,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000133-1,2025-02-05,Self-Assessments,Clinical Science,SURGSA,NA,Surgery Self-Assessment,Scale,25,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000141-1,2025-02-13,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,28,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000148-1,2025-03-04,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,72,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000154-1,2025-03-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,68,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000191-1,2025-05-09,Subject Exams,Basic Science,GRSANAT,GAOnly,Gross Anatomy Subject Exam,EPC,69,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000195-1,2025-05-22,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,90,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000202-1,2025-05-31,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,49,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000222-1,2025-06-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,61,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000236-1,2025-07-04,Subject Exams,Basic Science,PATH,NA,Pathology Subject Exam,EPC,100,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000243-1,2025-07-10,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,63,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000253-1,2025-08-01,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,52,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000271-1,2025-08-16,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,70,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000283-1,2025-09-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,59,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000285-1,2025-09-04,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,95,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000289-1,2025-09-13,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,57,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000301-1,2025-10-03,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,54,STEP1,23
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000336-1,2025-11-11,Subject Exams,Basic Science,PHYSIO,PhyOnly,Physiology Subject Exam,EPC,46,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000348-1,2025-11-28,Subject Exams,Basic Science,BEHAVE,NA,Behavioral Sciences Subject Exam,EPC,66,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000349-1,2025-11-30,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,70,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000383-1,2026-02-10,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,45,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000384-1,2026-02-13,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,70,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000398-1,2026-03-11,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,37,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000416-1,2026-04-08,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,54,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000434-1,2026-05-14,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,66,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000438-1,2026-05-18,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,47,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000441-1,2026-05-22,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,54,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000454-1,2026-06-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,44,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000487-1,2026-07-25,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,81,NA,NA
+979166_E00830,ANNA EL-MOHAMMADI,OB-10000496-1,2026-08-13,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,50,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000011-1,2024-08-22,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,53,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000026-1,2024-09-18,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,55,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000040-1,2024-10-03,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,90,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000044-1,2024-10-08,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,61,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000061-1,2024-10-24,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,68,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000068-1,2024-11-08,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,77,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000089-1,2024-12-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,62,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000095-1,2024-12-17,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,74,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000100-1,2024-12-22,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,46,STEP1,6
+979166_E00843,KAYLYN WALTON,OB-10000101-1,2024-12-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,59,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000119-1,2025-01-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,75,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000125-1,2025-01-24,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,46,STEP1,6
+979166_E00843,KAYLYN WALTON,OB-10000145-1,2025-02-21,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,42,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000147-1,2025-03-03,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,60,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000148-1,2025-03-04,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,59,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000156-1,2025-03-24,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,244,STEP2,82
+979166_E00843,KAYLYN WALTON,OB-10000157-1,2025-03-28,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,91,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000209-1,2025-06-06,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,100,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000222-1,2025-06-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,61,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000228-1,2025-06-21,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,92,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000234-1,2025-06-30,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,51,STEP1,14
+979166_E00843,KAYLYN WALTON,OB-10000236-1,2025-07-04,Subject Exams,Basic Science,PATH,NA,Pathology Subject Exam,EPC,66,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000245-1,2025-07-18,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,74,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000261-1,2025-08-04,Self-Assessments,Clinical Science,PSYCHSA,NA,Psychiatry Self-Assessment,Scale,20,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000282-1,2025-09-03,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,45,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000334-1,2025-11-09,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,72,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000356-1,2025-12-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,49,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000393-1,2026-03-03,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,46,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000398-1,2026-03-11,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,31,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000414-1,2026-04-03,Subject Exams,Basic Science,PATH,NA,Pathology Subject Exam,EPC,58,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000416-1,2026-04-08,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,56,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000433-1,2026-05-10,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,92,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000436-1,2026-05-16,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,53,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000463-1,2026-06-18,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,66,NA,NA
+979166_E00843,KAYLYN WALTON,OB-10000468-1,2026-06-25,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,262,STEP2,93
+979166_E00843,KAYLYN WALTON,OB-10000488-1,2026-07-31,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,67,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000049-1,2024-10-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,64,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000050-1,2024-10-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,61,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000052-1,2024-10-17,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,40,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000059-1,2024-10-22,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,43,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000088-1,2024-12-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,68,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000134-1,2025-02-07,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,66,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000155-1,2025-03-20,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,78,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000161-1,2025-04-01,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,66,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000175-1,2025-04-22,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,77,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000220-1,2025-06-17,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,48,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000230-1,2025-06-25,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,78,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000243-1,2025-07-10,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,57,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000253-1,2025-08-01,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,86,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000255-1,2025-08-01,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,74,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000271-1,2025-08-16,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,44,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000272-1,2025-08-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,58,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000294-1,2025-09-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,72,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000302-1,2025-10-04,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,233,STEP2,69
+979166_E00881,MAJDI SLAUGHTER,OB-10000303-1,2025-10-04,Subject Exams,Advanced Clinical Science,EMERMED,NA,Emergency Medicine Subject Exam,EPC,48,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000319-1,2025-10-19,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,24,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000320-1,2025-10-21,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,43,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000334-1,2025-11-09,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,46,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000372-1,2026-01-12,Subject Exams,Clinical Science,MEDSUBI,NA,Internal Medicine Subject Exam,EPC,45,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000381-1,2026-02-02,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,65,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000388-1,2026-02-24,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,77,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000390-1,2026-02-26,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,59,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000391-1,2026-02-26,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,75,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000419-1,2026-04-11,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,60,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000420-1,2026-04-13,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,43,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000437-1,2026-05-17,Self-Assessments,Comprehensive,CCSSA,NA,Comprehensive Clinical Science Self-Assessment,Scale,260,STEP2,92
+979166_E00881,MAJDI SLAUGHTER,OB-10000448-1,2026-05-25,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,45,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000453-1,2026-05-31,Subject Exams,Clinical Science,MEDSUBI,NA,Internal Medicine Subject Exam,EPC,56,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000456-1,2026-06-07,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,84,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000463-1,2026-06-18,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,74,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000465-1,2026-06-18,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,64,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000486-1,2026-07-23,Self-Assessments,Clinical Science,EMERSA,NA,Emergency Medicine Self-Assessment,Scale,20,NA,NA
+979166_E00881,MAJDI SLAUGHTER,OB-10000498-1,2026-08-17,Subject Exams,Basic Science,PATH,NA,Pathology Subject Exam,EPC,67,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000031-1,2024-09-25,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,230,STEP2,65
+979166_E00932,BAILEY AL-JABOUR,OB-10000036-1,2024-09-30,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,58,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000041-1,2024-10-05,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,80,STEP1,98
+979166_E00932,BAILEY AL-JABOUR,OB-10000044-1,2024-10-08,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,74,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000074-1,2024-11-18,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,59,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000077-1,2024-11-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,54,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000082-1,2024-12-02,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,69,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000087-1,2024-12-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,37,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000090-1,2024-12-14,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,71,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000131-1,2025-02-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,67,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000137-1,2025-02-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,65,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000158-1,2025-03-29,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,58,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000161-1,2025-04-01,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,67,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000182-1,2025-04-24,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,65,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000206-1,2025-06-03,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,45,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000223-1,2025-06-19,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,91,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000228-1,2025-06-21,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,76,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000236-1,2025-07-04,Subject Exams,Basic Science,PATH,NA,Pathology Subject Exam,EPC,65,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000242-1,2025-07-09,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,65,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000271-1,2025-08-16,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,42,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000298-1,2025-10-02,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,65,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000306-1,2025-10-07,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,100,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000326-1,2025-10-27,Self-Assessments,Clinical Science,FAMEDSA,NA,Family Medicine Self-Assessment,Scale,25,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000333-1,2025-11-05,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,68,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000337-1,2025-11-12,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,42,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000359-1,2025-12-15,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,88,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000402-1,2026-03-18,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,68,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000422-1,2026-04-18,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,58,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000438-1,2026-05-18,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,71,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000447-1,2026-05-25,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,71,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000449-1,2026-05-26,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,70,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000451-1,2026-05-29,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,87,STEP1,100
+979166_E00932,BAILEY AL-JABOUR,OB-10000452-1,2026-05-31,Subject Exams,Clinical Science,MEDSUBI,NA,Internal Medicine Subject Exam,EPC,79,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000461-1,2026-06-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,64,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000493-1,2026-08-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,73,NA,NA
+979166_E00932,BAILEY AL-JABOUR,OB-10000494-1,2026-08-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,64,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000032-1,2024-09-27,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,79,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000038-1,2024-10-03,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,74,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000045-1,2024-10-12,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,72,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000051-1,2024-10-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,69,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000082-1,2024-12-02,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,57,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000087-1,2024-12-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,78,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000109-1,2025-01-02,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,52,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000120-1,2025-01-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,51,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000121-1,2025-01-19,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,39,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000134-1,2025-02-07,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,68,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000151-1,2025-03-18,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,38,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000229-1,2025-06-21,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,59,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000234-1,2025-06-30,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,47,STEP1,7
+979166_E00948,CODY FIMBRES,OB-10000251-1,2025-07-27,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,205,STEP2,28
+979166_E00948,CODY FIMBRES,OB-10000254-1,2025-08-01,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,43,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000256-1,2025-08-03,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,78,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000272-1,2025-08-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,72,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000289-1,2025-09-13,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,94,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000295-1,2025-09-24,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,61,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000296-1,2025-09-26,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,70,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000314-1,2025-10-14,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,41,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000320-1,2025-10-21,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,34,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000321-1,2025-10-22,Self-Assessments,Clinical Science,EMERSA,NA,Emergency Medicine Self-Assessment,Scale,28,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000334-1,2025-11-09,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,66,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000346-1,2025-11-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,74,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000347-1,2025-11-28,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,61,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000351-1,2025-12-02,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,72,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000353-1,2025-12-05,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,97,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000397-1,2026-03-10,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,75,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000398-1,2026-03-11,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,51,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000416-1,2026-04-08,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,51,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000419-1,2026-04-11,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,58,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000420-1,2026-04-13,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,70,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000432-1,2026-05-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,77,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000477-1,2026-07-08,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,64,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000480-1,2026-07-14,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,67,NA,NA
+979166_E00948,CODY FIMBRES,OB-10000499-1,2026-08-20,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,37,STEP1,1
+979166_E00961,IAN AUSTIN,OB-10000021-1,2024-09-07,Subject Exams,Basic Science,BEHAVE,NA,Behavioral Sciences Subject Exam,EPC,62,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000022-1,2024-09-08,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,72,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000031-1,2024-09-25,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,218,STEP2,47
+979166_E00961,IAN AUSTIN,OB-10000033-1,2024-09-28,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,65,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000037-1,2024-09-30,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,54,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000040-1,2024-10-03,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,81,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000051-1,2024-10-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,58,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000064-1,2024-10-29,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,210,STEP2,35
+979166_E00961,IAN AUSTIN,OB-10000069-1,2024-11-08,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,48,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000095-1,2024-12-17,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,70,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000107-1,2025-01-01,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,52,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000110-1,2025-01-03,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,81,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000119-1,2025-01-15,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,79,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000188-1,2025-05-05,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,69,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000199-1,2025-05-27,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,71,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000228-1,2025-06-21,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,65,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000256-1,2025-08-03,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,36,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000259-1,2025-08-04,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,42,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000262-1,2025-08-05,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,56,STEP1,31
+979166_E00961,IAN AUSTIN,OB-10000285-1,2025-09-04,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,80,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000305-1,2025-10-06,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,72,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000310-1,2025-10-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,68,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000318-1,2025-10-19,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,80,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000331-1,2025-11-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,65,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000361-1,2025-12-21,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,70,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000374-1,2026-01-16,Self-Assessments,Clinical Science,MEDICSA,NA,Medicine Self-Assessment,Scale,17,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000396-1,2026-03-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,71,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000423-1,2026-04-19,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,57,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000433-1,2026-05-10,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,46,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000446-1,2026-05-23,Subject Exams,Clinical Science,MEDSUBI,NA,Internal Medicine Subject Exam,EPC,68,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000476-1,2026-07-08,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,92,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000479-1,2026-07-13,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,56,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000482-1,2026-07-18,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,81,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000487-1,2026-07-25,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,72,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000489-1,2026-08-04,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,75,NA,NA
+979166_E00961,IAN AUSTIN,OB-10000495-1,2026-08-12,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,61,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000014-1,2024-08-30,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,42,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000021-1,2024-09-07,Subject Exams,Basic Science,BEHAVE,NA,Behavioral Sciences Subject Exam,EPC,71,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000019-1,2024-09-07,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,48,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000037-1,2024-09-30,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,27,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000110-1,2025-01-03,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,64,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000121-1,2025-01-19,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,61,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000129-1,2025-01-28,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,96,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000131-1,2025-02-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,77,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000134-1,2025-02-07,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,81,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000135-1,2025-02-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,45,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000162-1,2025-04-03,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,198,STEP2,20
+979166_E01091,RACHEL VASQUEZ,OB-10000166-1,2025-04-08,Subject Exams,Advanced Clinical Science,EMERMED,NA,Emergency Medicine Subject Exam,EPC,48,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000167-1,2025-04-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,68,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000188-1,2025-05-05,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,83,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000187-1,2025-05-05,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,36,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000191-1,2025-05-09,Subject Exams,Basic Science,GRSANAT,GAOnly,Gross Anatomy Subject Exam,EPC,69,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000223-1,2025-06-19,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,57,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000224-1,2025-06-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,60,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000238-1,2025-07-07,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,83,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000239-1,2025-07-07,Self-Assessments,Comprehensive,CBSSA,NA,Comprehensive Basic Science Self-Assessment,EPC,62,STEP1,60
+979166_E01091,RACHEL VASQUEZ,OB-10000244-1,2025-07-16,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,54,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000269-1,2025-08-14,Subject Exams,Clinical Science,FAM-MED,FamC,Family Medicine Core Subject Exam,EPC,57,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000278-1,2025-08-26,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,67,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000296-1,2025-09-26,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,58,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000312-1,2025-10-13,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,48,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000322-1,2025-10-22,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,64,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000325-1,2025-10-26,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,76,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000328-1,2025-11-01,Subject Exams,Basic Science,PHYSIO,PhyOnly,Physiology Subject Exam,EPC,96,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000335-1,2025-11-10,Subject Exams,Clinical Science,MEDSUBI,NA,Internal Medicine Subject Exam,EPC,44,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000343-1,2025-11-16,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,59,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000349-1,2025-11-30,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,70,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000351-1,2025-12-02,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,39,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000377-1,2026-01-24,Subject Exams,Basic Science,BIOCHEM,NA,Biochemistry Subject Exam,EPC,90,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000397-1,2026-03-10,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,56,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000419-1,2026-04-11,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,59,NA,NA
+979166_E01091,RACHEL VASQUEZ,OB-10000431-1,2026-05-04,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,77,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000003-1,2024-08-02,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,72,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000008-1,2024-08-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,75,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000020-1,2024-09-07,Self-Assessments,Comprehensive,CBSSA,NA,Comprehensive Basic Science Self-Assessment,EPC,82,STEP1,99
+979166_E01176,MARTHA SYSAVOUNG,OB-10000024-1,2024-09-10,Subject Exams,Basic Science,PHARM,NA,Pharmacology Subject Exam,EPC,75,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000027-1,2024-09-18,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,55,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000041-1,2024-10-05,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,55,STEP1,27
+979166_E01176,MARTHA SYSAVOUNG,OB-10000048-1,2024-10-14,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,68,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000047-1,2024-10-14,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,84,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000063-1,2024-10-27,Subject Exams,Basic Science,BEHAVE,NA,Behavioral Sciences Subject Exam,EPC,48,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000100-1,2024-12-22,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,54,STEP1,23
+979166_E01176,MARTHA SYSAVOUNG,OB-10000112-1,2025-01-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,73,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000122-1,2025-01-20,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,57,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000145-1,2025-02-21,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,69,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000155-1,2025-03-20,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,78,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000167-1,2025-04-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,50,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000195-1,2025-05-22,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,73,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000202-1,2025-05-31,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,63,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000215-1,2025-06-13,Subject Exams,Basic Science,BEHAVE,NA,Behavioral Sciences Subject Exam,EPC,65,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000228-1,2025-06-21,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,67,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000245-1,2025-07-18,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,78,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000252-1,2025-07-29,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,62,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000253-1,2025-08-01,Customized Assessment Services,Practice,CASNP,NA,CAS Practice,PC,79,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000261-1,2025-08-04,Self-Assessments,Clinical Science,PSYCHSA,NA,Psychiatry Self-Assessment,Scale,17,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000296-1,2025-09-26,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,57,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000319-1,2025-10-19,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,79,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000341-1,2025-11-13,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,65,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000343-1,2025-11-16,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,82,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000363-1,2025-12-25,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,58,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000373-1,2026-01-12,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,240,STEP2,78
+979166_E01176,MARTHA SYSAVOUNG,OB-10000405-1,2026-03-21,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,59,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000412-1,2026-03-29,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,58,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000427-1,2026-04-23,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,73,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000441-1,2026-05-22,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,39,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000447-1,2026-05-25,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,83,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000482-1,2026-07-18,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,55,NA,NA
+979166_E01176,MARTHA SYSAVOUNG,OB-10000494-1,2026-08-10,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,69,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000003-1,2024-08-02,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,56,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000021-1,2024-09-07,Subject Exams,Basic Science,BEHAVE,NA,Behavioral Sciences Subject Exam,EPC,60,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000020-1,2024-09-07,Self-Assessments,Comprehensive,CBSSA,NA,Comprehensive Basic Science Self-Assessment,EPC,78,STEP1,97
+979166_E01275,SKYLINN GUTIERREZ,OB-10000038-1,2024-10-03,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,80,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000042-1,2024-10-05,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,86,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000047-1,2024-10-14,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,79,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000105-1,2024-12-28,Subject Exams,Clinical Science,OBGYN,NA,Obstetrics and Gynecology Subject Exam,EPC,65,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000107-1,2025-01-01,Subject Exams,Clinical Science,CLNEURO,NA,Clinical Neurology Subject Exam,EPC,73,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000120-1,2025-01-17,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,87,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000137-1,2025-02-09,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,46,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000169-1,2025-04-11,Subject Exams,Health Systems Science,HSS,NA,Health Systems Science Examination,PC,38,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000225-1,2025-06-20,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,80,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000227-1,2025-06-20,Subject Exams,Clinical Science,SURGERY,NA,Surgery Subject Exam,EPC,79,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000243-1,2025-07-10,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,87,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000254-1,2025-08-01,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,73,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000301-1,2025-10-03,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,47,STEP1,7
+979166_E01275,SKYLINN GUTIERREZ,OB-10000322-1,2025-10-22,Subject Exams,Basic Science,MICRO,MicOnly,Microbiology Subject Exam,EPC,52,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000331-1,2025-11-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,41,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000337-1,2025-11-12,Subject Exams,Clinical Science,AMBC,NA,Ambulatory Care Subject Exam,EPC,64,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000346-1,2025-11-23,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,63,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000353-1,2025-12-05,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,47,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000371-1,2026-01-09,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,194,STEP2,16
+979166_E01275,SKYLINN GUTIERREZ,OB-10000385-1,2026-02-14,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,93,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000403-1,2026-03-18,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,62,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000411-1,2026-03-28,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,219,STEP2,48
+979166_E01275,SKYLINN GUTIERREZ,OB-10000429-1,2026-04-25,Self-Assessments,Clinical Science,EMERSA,NA,Emergency Medicine Self-Assessment,Scale,16,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000430-1,2026-04-27,Subject Exams,Comprehensive,BASIC,NA,Comprehensive Basic Science Exam,EPC,70,STEP1,88
+979166_E01275,SKYLINN GUTIERREZ,OB-10000445-1,2026-05-22,Subject Exams,Advanced Clinical Science,EMERMED,NA,Emergency Medicine Subject Exam,EPC,92,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000454-1,2026-06-04,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,55,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000468-1,2026-06-25,Subject Exams,Comprehensive,CLINICL,NA,Comprehensive Clinical Science Exam,Scale,224,STEP2,56
+979166_E01275,SKYLINN GUTIERREZ,OB-10000481-1,2026-07-14,Subject Exams,Clinical Science,PSYCH,NA,Psychiatry Subject Exam,EPC,39,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000482-1,2026-07-18,Customized Assessment Services,Proctored,CASB,NA,CAS Proctored,PC,54,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000488-1,2026-07-31,Subject Exams,Clinical Science,MEDICIN,NA,Medicine Subject Exam,EPC,68,NA,NA
+979166_E01275,SKYLINN GUTIERREZ,OB-10000497-1,2026-08-16,Subject Exams,Clinical Science,PEDS,NA,Pediatrics Subject Exam,EPC,53,NA,NA
