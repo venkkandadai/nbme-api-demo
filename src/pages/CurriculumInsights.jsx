@@ -317,7 +317,7 @@ const firstAdministration = cbseAdministrations[0];
               onClick={handleApiCall}
               disabled={apiLoading}
             >
-              {apiLoading ? "Sending..." : 'Click me to "Send"'}
+              {apiLoading ? "Sending..." : 'Click to "Send"'}
             </button>
           </div>
 
