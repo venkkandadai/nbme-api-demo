@@ -186,11 +186,17 @@ function Home() {
 
       {/* EXAMPLES */}
       <section className="demo-path-section">
-  <div id="demo-paths" className="demo-path-anchor">
-    <p className="section-kicker">What could that enable?</p>
+      <div id="demo-paths" className="demo-path-anchor">
+  <p className="section-kicker">From API to experience</p>
 
-    <h2>See two examples.</h2>
-  </div>
+  <h2>See what connected assessment data could enable.</h2>
+
+  <p className="demo-path-intro">
+    Data and technology teams could connect NBME assessment data to
+    institutional systems. Here are two illustrative examples of experiences
+    those systems could support.
+  </p>
+</div>
 
         <div className="demo-path-grid">
           {/* STUDENT INSIGHTS */}
