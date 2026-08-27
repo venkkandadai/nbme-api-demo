@@ -4037,3 +4037,16 @@
   font-size: 16px;
   line-height: 1.55;
 }
+
+.api-client-send {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.send-arrow {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1;
+}

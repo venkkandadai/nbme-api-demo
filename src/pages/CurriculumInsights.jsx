@@ -313,12 +313,21 @@ const firstAdministration = cbseAdministrations[0];
             </div>
 
             <button
-              className="api-client-send"
-              onClick={handleApiCall}
-              disabled={apiLoading}
-            >
-              {apiLoading ? "Sending..." : 'Click to "Send"'}
-            </button>
+  className="api-client-send"
+  onClick={handleApiCall}
+  disabled={apiLoading}
+>
+  {apiLoading ? (
+    "Sending..."
+  ) : (
+    <>
+      <span>Click to "Send"</span>
+      <span className="send-arrow" aria-hidden="true">
+        →
+      </span>
+    </>
+  )}
+</button>
           </div>
 
           <div className="api-client-tabs">
