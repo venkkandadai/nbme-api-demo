@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-function Interest() {
+function Interest({ isModal = false, onClose }) {
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState("");
@@ -54,7 +54,7 @@ function Interest() {
 
   if (submitted) {
     return (
-      <main className="interest-page">
+      <main className={isModal ? "interest-page interest-page-modal" : "interest-page"}>
         <section className="interest-success">
           <div className="success-icon">✓</div>
 
@@ -69,18 +69,24 @@ function Interest() {
           </p>
 
           <button
-            className="primary-button"
-            onClick={() => (window.location.hash = "home")}
-          >
-            Return to demo
-          </button>
+  className="primary-button"
+  onClick={() => {
+    if (isModal && onClose) {
+      onClose();
+    } else {
+      window.location.hash = "home";
+    }
+  }}
+>
+  {isModal ? "Close" : "Return to demo"}
+</button>
         </section>
       </main>
     );
   }
 
   return (
-    <main className="interest-page">
+    <main className={isModal ? "interest-page interest-page-modal" : "interest-page"}>
       <section className="interest-intro">
         <p className="eyebrow">Stay connected</p>
 

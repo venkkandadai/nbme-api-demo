@@ -12,6 +12,7 @@ function App() {
   );
 
   const [showIdleWarning, setShowIdleWarning] = useState(false);
+  const [showInterestModal, setShowInterestModal] = useState(false);
 
   useEffect(() => {
     const handleHashChange = () => {
@@ -97,7 +98,33 @@ function App() {
 
   return (
     <>
-      <Navbar />
+      <Navbar onInterestClick={() => setShowInterestModal(true)} />
+
+      {showInterestModal && (
+  <div
+    className="interest-modal-overlay"
+    onClick={() => setShowInterestModal(false)}
+  >
+    <div
+      className="interest-modal"
+      onClick={(event) => event.stopPropagation()}
+    >
+      <button
+        type="button"
+        className="interest-modal-close"
+        onClick={() => setShowInterestModal(false)}
+        aria-label="Close interest form"
+      >
+        ×
+      </button>
+
+      <Interest
+  isModal
+  onClose={() => setShowInterestModal(false)}
+/>
+    </div>
+  </div>
+)}
 
       {showIdleWarning && (
   <div className="idle-warning-overlay">

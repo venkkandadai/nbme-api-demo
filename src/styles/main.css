@@ -4050,3 +4050,1002 @@
   font-weight: 800;
   line-height: 1;
 }
+
+/* =========================================================
+   KELLY REDESIGN - GLOBAL SHELL
+   ========================================================= */
+
+   .demo-topbar {
+    height: 74px;
+    padding: 0 28px;
+  
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  
+  .demo-brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  
+    color: #111827;
+    text-decoration: none;
+  }
+  
+  .demo-brand-logo {
+    width: 92px;
+    height: auto;
+  }
+  
+  .demo-brand-divider {
+    width: 1px;
+    height: 32px;
+    background: #d1d5db;
+  }
+  
+  .demo-brand-title {
+    font-size: 18px;
+    font-weight: 800;
+    color: #111827;
+  }
+  
+  .demo-interest-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+  
+    padding: 13px 22px;
+  
+    border: none;
+    border-radius: 999px;
+  
+    background: #0b84d8;
+    color: #ffffff;
+  
+    font-size: 15px;
+    font-weight: 800;
+  
+    cursor: pointer;
+  }
+  
+  .demo-interest-button:hover {
+    background: #006fbd;
+  }
+  
+  .demo-toggle-bar {
+    padding: 12px 24px;
+  
+    display: flex;
+    justify-content: center;
+  
+    background:
+      linear-gradient(
+        90deg,
+        #6a1b73 0%,
+        #101b40 52%,
+        #08b8b1 100%
+      );
+  }
+  
+  
+  .demo-toggle {
+    position: relative;
+  
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  
+    width: 520px;
+    padding: 4px;
+  
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 14px;
+  
+    background: rgba(15, 23, 42, 0.45);
+  
+    overflow: hidden;
+  }
+  
+  /* The white selection actually slides between tabs */
+  .demo-toggle-slider {
+    position: absolute;
+  
+    top: 4px;
+    bottom: 4px;
+    left: 4px;
+  
+    width: calc((100% - 8px) / 3);
+  
+    background: #ffffff;
+  
+    border-radius: 10px;
+  
+    box-shadow:
+      0 0 0 2px rgba(82, 190, 233, 0.38),
+      0 3px 10px rgba(0, 0, 0, 0.16);
+  
+    transition:
+      transform 0.26s cubic-bezier(0.4, 0, 0.2, 1);
+  
+    pointer-events: none;
+  }
+  
+  /* Slider positions */
+  
+  .demo-toggle-slider.position-home {
+    transform: translateX(0);
+  }
+  
+  .demo-toggle-slider.position-student {
+    transform: translateX(100%);
+  }
+  
+  .demo-toggle-slider.position-curriculum {
+    transform: translateX(200%);
+  }
+  
+  
+  /* Buttons sit above the moving slider */
+  
+  .demo-toggle-item {
+    position: relative;
+    z-index: 1;
+  
+    min-width: 0;
+    padding: 12px 18px;
+  
+    border: none;
+    border-radius: 10px;
+  
+    background: transparent;
+  
+    color: rgba(255, 255, 255, 0.92);
+  
+    font-size: 14px;
+    font-weight: 800;
+  
+    cursor: pointer;
+  
+    transition:
+      color 0.24s ease;
+  }
+  
+  .demo-toggle-item:hover:not(.active) {
+    color: #ffffff;
+  }
+  
+  .demo-toggle-item.active {
+    background: transparent;
+    color: #10243f;
+  
+    box-shadow: none;
+    transform: none;
+  }
+
+  /* =========================================================
+   KELLY REDESIGN - HOW IT WORKS
+   ========================================================= */
+
+.kelly-home-hero {
+  min-height: calc(100vh - 150px);
+  padding: 64px 7% 70px;
+
+  background:
+    radial-gradient(circle at 0% 5%, rgba(115, 32, 126, 0.58), transparent 38%),
+    radial-gradient(circle at 100% 5%, rgba(0, 191, 181, 0.7), transparent 34%),
+    linear-gradient(135deg, #11152d 0%, #07172a 58%, #071c2b 100%);
+
+  color: #ffffff;
+}
+
+.kelly-home-grid {
+  max-width: 1380px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(620px, 1.15fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.kelly-home-copy {
+  text-align: left;
+}
+
+.kelly-home-eyebrow {
+  margin: 0 0 28px;
+
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.kelly-home-copy h1 {
+  max-width: 650px;
+  margin: 0 0 18px;
+
+  color: #ffffff;
+  font-size: clamp(44px, 4vw, 62px);
+  font-weight: 800;
+  line-height: 1.08;
+}
+
+.kelly-home-lead {
+  max-width: 640px;
+  margin: 0 0 28px;
+
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.kelly-pilot-quotes {
+  display: grid;
+  gap: 16px;
+}
+
+.kelly-pilot-quote {
+  padding: 18px 22px;
+
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+}
+
+.kelly-pilot-quote p {
+  margin: 0 0 9px;
+
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.kelly-pilot-quote span {
+  display: block;
+
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+
+/* Workflow panel */
+
+.kelly-workflow-panel {
+  padding: 18px;
+
+  background: #ffffff;
+  border-radius: 20px;
+
+  color: #132033;
+
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.22);
+}
+
+.kelly-workflow-toolbar {
+  min-height: 40px;
+  padding: 0 0 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  color: #657184;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.kelly-pause-button {
+  padding: 6px 12px;
+
+  border: 1px solid #c9d6e4;
+  border-radius: 999px;
+
+  background: #ffffff;
+  color: #19456e;
+
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+
+  cursor: pointer;
+}
+
+.kelly-pause-button:hover {
+  background: #f4f8fc;
+}
+
+.kelly-workflow-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.kelly-workflow-column {
+  position: relative;
+
+  min-height: 330px;
+  padding: 20px;
+
+  background: #f8fafc;
+  border: 1px solid #d9e1eb;
+  border-radius: 14px;
+}
+
+.kelly-workflow-column:first-child {
+  border-color: #7fc6e8;
+  box-shadow: inset 0 0 0 1px rgba(0, 152, 204, 0.15);
+}
+
+.kelly-workflow-column-api {
+  background: #f5f9fc;
+}
+
+.kelly-workflow-heading {
+  margin: 0 0 18px;
+
+  color: #164866;
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.kelly-workflow-list {
+  position: relative;
+
+  display: grid;
+  gap: 12px;
+}
+
+.kelly-workflow-row {
+  min-height: 33px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.kelly-workflow-row > span {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #8cc9ec;
+  border-radius: 50%;
+
+  background: #ffffff;
+  color: #0057b8;
+
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.kelly-workflow-row strong {
+  color: #16324b;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.kelly-api-payoff {
+  margin-top: 32px;
+  padding-top: 20px;
+
+  border-top: 1px solid #d9e1eb;
+}
+
+.kelly-api-payoff strong {
+  display: block;
+  margin-bottom: 7px;
+
+  color: #122c43;
+  font-size: 16px;
+}
+
+.kelly-api-payoff p {
+  margin: 0;
+
+  color: #4f6172;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.kelly-workflow-note {
+  margin: 12px 2px 0;
+
+  color: #7d8792;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+
+/* Moving dot */
+
+.kelly-workflow-list-manual {
+  padding-left: 18px;
+}
+
+.kelly-manual-animation-track {
+  position: absolute;
+
+  top: 4px;
+  bottom: 4px;
+  left: 0;
+
+  width: 2px;
+
+  background: #d8e2ea;
+}
+
+.kelly-manual-animation-dot {
+  position: absolute;
+
+  left: 50%;
+  top: 0;
+
+  width: 12px;
+  height: 12px;
+
+  border-radius: 50%;
+
+  background: #21c7df;
+
+  box-shadow:
+    0 0 0 6px rgba(33, 199, 223, 0.13),
+    0 0 14px rgba(33, 199, 223, 0.7);
+
+  transform: translate(-50%, -50%);
+
+  animation: kellyManualTravel 9s ease-in-out infinite;
+}
+
+@keyframes kellyManualTravel {
+  0% {
+    top: 0;
+    opacity: 0;
+  }
+
+  5% {
+    opacity: 1;
+  }
+
+  45% {
+    top: 100%;
+    opacity: 1;
+  }
+
+  50% {
+    top: 100%;
+    opacity: 0;
+  }
+
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+
+.animations-paused .kelly-manual-animation-dot {
+  animation-play-state: paused;
+}
+
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .kelly-home-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kelly-home-copy h1,
+  .kelly-home-lead {
+    max-width: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .kelly-home-hero {
+    padding: 42px 20px 55px;
+  }
+
+  .kelly-workflow-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kelly-workflow-column {
+    min-height: auto;
+  }
+}
+
+.kelly-workflow-list-api {
+  padding-left: 18px;
+}
+
+.kelly-api-animation-track {
+  position: absolute;
+
+  top: 4px;
+  bottom: 4px;
+  left: 0;
+
+  width: 2px;
+
+  background: #b7d5f8;
+}
+
+.kelly-api-animation-dot {
+  position: absolute;
+
+  left: 50%;
+  top: 0;
+
+  width: 12px;
+  height: 12px;
+
+  border-radius: 50%;
+
+  background: #0057b8;
+
+  box-shadow:
+    0 0 0 6px rgba(0, 87, 184, 0.12),
+    0 0 14px rgba(0, 87, 184, 0.55);
+
+  transform: translate(-50%, -50%);
+
+  animation: kellyApiTravel 9s ease-in-out infinite;
+}
+
+@keyframes kellyApiTravel {
+  0%,
+  55% {
+    top: 0;
+    opacity: 0;
+  }
+
+  60% {
+    top: 0;
+    opacity: 1;
+  }
+
+  78% {
+    top: 100%;
+    opacity: 1;
+  }
+
+  83% {
+    top: 100%;
+    opacity: 0;
+  }
+
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+
+.animations-paused .kelly-api-animation-dot {
+  animation-play-state: paused;
+}
+
+/* =========================================================
+   INTEREST MODAL
+   ========================================================= */
+
+   .interest-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    padding: 30px;
+  
+    background: rgba(4, 12, 28, 0.72);
+    backdrop-filter: blur(6px);
+  }
+  
+  .interest-modal {
+    position: relative;
+  
+    width: min(760px, 94vw);
+    max-height: 90vh;
+    overflow-y: auto;
+  
+    background: #ffffff;
+    border-radius: 24px;
+  
+    box-shadow: 0 30px 90px rgba(0, 0, 0, 0.35);
+  }
+  
+  .interest-modal-close {
+    position: absolute;
+    top: 16px;
+    right: 18px;
+    z-index: 2;
+  
+    width: 38px;
+    height: 38px;
+  
+    border: none;
+    border-radius: 50%;
+  
+    background: #f1f5f9;
+    color: #334155;
+  
+    font-size: 26px;
+    line-height: 1;
+  
+    cursor: pointer;
+  }
+  
+  .interest-modal-close:hover {
+    background: #e2e8f0;
+  }
+  
+  .interest-page-modal {
+    max-width: none;
+    margin: 0;
+    padding: 42px;
+  }
+  
+  .interest-page-modal .interest-form {
+    box-shadow: none;
+  }
+
+  /* =========================================================
+   KELLY REDESIGN - STUDENT INSIGHTS
+   ========================================================= */
+
+.kelly-student-page {
+  min-height: calc(100vh - 150px);
+  max-width: none;
+  margin: 0;
+  padding: 58px 0 80px;
+
+  background:
+    radial-gradient(circle at 0% 0%, rgba(115, 32, 126, 0.58), transparent 34%),
+    radial-gradient(circle at 100% 0%, rgba(0, 191, 181, 0.68), transparent 32%),
+    linear-gradient(135deg, #11152d 0%, #07172a 58%, #071c2b 100%);
+}
+
+/* Page introduction */
+
+.kelly-student-page .student-insights-intro {
+  max-width: 1240px;
+  margin: 0 auto 42px;
+  padding: 0 40px;
+  text-align: left;
+}
+
+.kelly-student-page .student-insights-intro .eyebrow {
+  margin-bottom: 16px;
+
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.kelly-student-page .student-insights-intro h1 {
+  max-width: 1050px;
+  margin: 0 0 18px;
+
+  color: #ffffff;
+  font-size: clamp(40px, 4vw, 56px);
+  line-height: 1.08;
+}
+
+.kelly-student-page .student-insights-lead {
+  max-width: 950px;
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+
+/* Main API demonstration panel */
+
+.kelly-student-page .api-first-demo {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 34px 38px;
+
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 20px;
+
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24);
+}
+
+.kelly-student-page .api-first-header {
+  margin-bottom: 28px;
+}
+
+.kelly-student-page .api-first-header h2 {
+  color: #12263a;
+}
+
+.kelly-student-page .api-first-header > div:last-child > p:last-child {
+  color: #6b7280;
+}
+
+
+/* Keep API client bright and prominent */
+
+.kelly-student-page .api-client {
+  border: 1px solid #cbd8e6;
+  border-radius: 14px;
+  overflow: hidden;
+
+  background: #ffffff;
+}
+
+.kelly-student-page .api-client-send {
+  background: #0788d4;
+  color: #ffffff;
+
+  box-shadow:
+    0 0 0 3px rgba(7, 136, 212, 0.14),
+    0 5px 15px rgba(7, 136, 212, 0.18);
+}
+
+.kelly-student-page .api-client-send:hover:not(:disabled) {
+  background: #006fbd;
+}
+
+
+/* Generated institutional experience */
+
+.kelly-student-page .student-insight-card {
+  max-width: 1240px;
+  margin: 40px auto 0;
+
+  background: #ffffff;
+  border-radius: 20px;
+
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24);
+}
+
+
+/* API animation stays readable against dark page */
+
+.kelly-student-page .api-call-animation {
+  background: #f8fafc;
+  border-radius: 16px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .kelly-student-page {
+    padding: 42px 20px 60px;
+  }
+
+  .kelly-student-page .student-insights-intro {
+    padding: 0;
+  }
+
+  .kelly-student-page .api-first-demo,
+  .kelly-student-page .student-insight-card {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+/* GET method is informational, not an action */
+.kelly-student-page .http-method {
+  background: #f3f4f6;
+  color: #6b7280;
+  border: 1px solid #d1d5db;
+  box-shadow: none;
+}
+
+/* Content-area data visualization */
+.kelly-student-page .student-subscore-fill {
+  background: linear-gradient(
+    90deg,
+    #7b197d 0%,
+    #b72eb8 100%
+  );
+}
+
+/* =========================================================
+   KELLY REDESIGN - CURRICULUM INSIGHTS
+   ========================================================= */
+
+   .kelly-curriculum-page {
+    min-height: calc(100vh - 150px);
+    max-width: none;
+    margin: 0;
+    padding: 58px 0 80px;
+  
+    background:
+      radial-gradient(circle at 0% 0%, rgba(115, 32, 126, 0.58), transparent 34%),
+      radial-gradient(circle at 100% 0%, rgba(0, 191, 181, 0.68), transparent 32%),
+      linear-gradient(135deg, #11152d 0%, #07172a 58%, #071c2b 100%);
+  }
+  
+  /* Page introduction */
+  
+  .kelly-curriculum-page .curriculum-insights-intro {
+    max-width: 1240px;
+    margin: 0 auto 42px;
+    padding: 0 40px;
+    text-align: left;
+  }
+  
+  .kelly-curriculum-page .curriculum-insights-intro .eyebrow {
+    margin-bottom: 16px;
+  
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  
+  .kelly-curriculum-page .curriculum-insights-intro h1 {
+    max-width: 1100px;
+    margin: 0 0 18px;
+  
+    color: #ffffff;
+    font-size: clamp(40px, 4vw, 56px);
+    line-height: 1.08;
+  }
+  
+  .kelly-curriculum-page .curriculum-insights-lead {
+    max-width: 1000px;
+    margin: 0;
+  
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 19px;
+    line-height: 1.55;
+  }
+  
+  
+  /* Main API demonstration panel */
+  
+  .kelly-curriculum-page .api-first-demo {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 34px 38px;
+  
+    background: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+  
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24);
+  }
+  
+  .kelly-curriculum-page .api-first-header {
+    margin-bottom: 28px;
+  }
+  
+  .kelly-curriculum-page .api-first-header h2 {
+    color: #12263a;
+  }
+  
+  .kelly-curriculum-page .api-first-header > div:last-child > p:last-child {
+    color: #6b7280;
+  }
+  
+  
+  /* API client */
+  
+  .kelly-curriculum-page .api-client {
+    border: 1px solid #cbd8e6;
+    border-radius: 14px;
+    overflow: hidden;
+  
+    background: #ffffff;
+  }
+  
+  /* GET is informational, not interactive */
+  
+  .kelly-curriculum-page .http-method {
+    background: #f3f4f6;
+    color: #6b7280;
+    border: 1px solid #d1d5db;
+    box-shadow: none;
+  }
+  
+  /* Send is the primary action */
+  
+  .kelly-curriculum-page .api-client-send {
+    background: #0788d4;
+    color: #ffffff;
+  
+    box-shadow:
+      0 0 0 3px rgba(7, 136, 212, 0.14),
+      0 5px 15px rgba(7, 136, 212, 0.18);
+  }
+  
+  .kelly-curriculum-page .api-client-send:hover:not(:disabled) {
+    background: #006fbd;
+  }
+  
+  
+  /* API animation */
+  
+  .kelly-curriculum-page .api-call-animation {
+    background: #f8fafc;
+    border-radius: 16px;
+  }
+  
+  
+  /* Generated curriculum experience */
+  
+  .kelly-curriculum-page .curriculum-insight-card {
+    max-width: 1240px;
+    margin: 40px auto 0;
+  
+    background: #ffffff;
+    border-radius: 20px;
+  
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24);
+  }
+  
+  
+  /* Data visualization colors */
+  
+  .kelly-curriculum-page .curriculum-category-bar {
+    background: linear-gradient(
+      90deg,
+      #7b197d 0%,
+      #b72eb8 100%
+    );
+  }
+  
+  .kelly-curriculum-page .curriculum-category-bar-track {
+    background: #e5e5e5;
+  }
+  
+  
+  /* Responsive */
+  
+  @media (max-width: 900px) {
+    .kelly-curriculum-page {
+      padding: 42px 20px 60px;
+    }
+  
+    .kelly-curriculum-page .curriculum-insights-intro {
+      padding: 0;
+    }
+  
+    .kelly-curriculum-page .api-first-demo,
+    .kelly-curriculum-page .curriculum-insight-card {
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+  }
+
+  .kelly-page-loading {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 40px;
+  
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 16px;
+    font-weight: 700;
+  }

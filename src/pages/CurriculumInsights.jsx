@@ -265,14 +265,14 @@ const firstAdministration = cbseAdministrations[0];
 
   if (!curriculumData.length) {
     return (
-      <main className="curriculum-insights-page">
-        <p>Loading curriculum example...</p>
-      </main>
+      <main className="curriculum-insights-page kelly-curriculum-page">
+  <p className="kelly-page-loading">Loading curriculum example...</p>
+</main>
     );
   }
 
   return (
-    <main className="curriculum-insights-page">
+    <main className="curriculum-insights-page kelly-curriculum-page">
       {/* INTRO */}
       <section className="curriculum-insights-intro">
         <p className="eyebrow">Curriculum Insights</p>

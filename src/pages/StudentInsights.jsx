@@ -165,9 +165,9 @@ useEffect(() => {
 
   if (!student) {
     return (
-      <main className="student-insights-page">
-        <p>Loading student insight...</p>
-      </main>
+      <main className="student-insights-page kelly-student-page">
+  <p className="kelly-page-loading">Loading student example...</p>
+</main>
     );
   }
 
@@ -218,7 +218,7 @@ useEffect(() => {
       };
 
   return (
-    <main className="student-insights-page">
+    <main className="student-insights-page kelly-student-page">
       <section className="student-insights-intro">
   <p className="eyebrow">Student Insights</p>
 
