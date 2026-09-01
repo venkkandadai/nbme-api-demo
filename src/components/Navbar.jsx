@@ -51,7 +51,7 @@ function Navbar({ onInterestClick }) {
           <span className="demo-brand-divider" />
 
           <span className="demo-brand-title">
-          Assessment Data API Concept Demo
+          API Concept Demo
           </span>
         </a>
 
