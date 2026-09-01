@@ -51,7 +51,7 @@ function Navbar({ onInterestClick }) {
           <span className="demo-brand-divider" />
 
           <span className="demo-brand-title">
-          NBME® | Assessment Data API Concept Demo
+          Assessment Data API Concept Demo
           </span>
         </a>
 
